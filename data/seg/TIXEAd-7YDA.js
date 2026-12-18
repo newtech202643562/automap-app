@@ -1,0 +1,1 @@
+window.AM_SG=window.AM_SG||{};window.AM_SG["TIXEAd-7YDA"]=[[0,"[Music]"],[4,"You have to discover"],[7,"performance. Swear to never use AI"],[11,"agents for something deterministically."],[13,"I do. Let's implement this and implement"],[16,"that."],[22,"Now I'm going to teach everyone to build"],[23,"it. So it's going to be super super"],[25,"amazing."]];

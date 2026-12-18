@@ -1,0 +1,1 @@
+window.AM_IX=window.AM_IX||{};Object.assign(window.AM_IX,{"qu":{"музика":"n0d,2,d,8,2,q,k,a,8,1,2,5,1,1,14,3,3,j,6","столітті":"n1a,3z","млн":"n2x","одному":"n34"}});

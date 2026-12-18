@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AutoMap · طبقة ذكاء فوق محتوى n8n</title>
+<meta name="description" content="AutoMap: ابحث في 353 فيديو و150,985 مقطع تفريغ من قناة n8n الرسمية، مع خطط بناء ومسارات تعلّم وروابط تفتح الفيديو على الثانية بالظبط.">
+<meta name="theme-color" content="#0b0f14">
+<meta name="color-scheme" content="dark light">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="AutoMap">
+<link rel="preload" href="assets/fonts/plex-ar-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<a class="skip" href="#view">تخطي إلى المحتوى</a>
+<div id="app" class="app">
+  <aside class="side" id="side"></aside>
+  <main class="main">
+    <header class="topbar" id="topbar"></header>
+    <div id="view" class="view" tabindex="-1"></div>
+    <footer class="foot" id="foot"></footer>
+  </main>
+</div>
+<nav class="tabbar" id="tabbar" aria-label="التنقل"></nav>
+<div class="sheet-wrap" id="sheetwrap" hidden>
+  <div class="sheet-bg" data-close="1"></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-label="المزيد" id="sheet"></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<noscript><p style="padding:24px;font-family:sans-serif">هذا التطبيق يحتاج JavaScript.</p></noscript>
+<script src="data/core.js"></script>
+<script src="data/videos.js"></script>
+<script src="data/vseg.js"></script>
+<script src="data/vinfo.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/ui.js"></script>
+<script src="assets/views.js"></script>
+<script src="assets/views2.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

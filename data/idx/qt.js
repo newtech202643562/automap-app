@@ -1,0 +1,1 @@
+window.AM_IX=window.AM_IX||{};Object.assign(window.AM_IX,{"qt":{"під":"n32,i,4","останню":"n3d","реабілітаціі":"n3q","ефірі":"n3v","жорстко":"n3x","освіти":"n42"}});

@@ -1,0 +1,26 @@
+{
+  "name": "AutoMap · طبقة ذكاء فوق محتوى n8n",
+  "short_name": "AutoMap",
+  "description": "بحث فوري في 353 فيديو و150,985 مقطع تفريغ من قناة n8n الرسمية، مع خطط بناء ومسارات تعلّم.",
+  "id": "/automap-app/",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0b0f14",
+  "theme_color": "#0b0f14",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["education", "productivity", "developer"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "البحث في المحتوى", "short_name": "بحث", "url": "./#/search", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "خطط البناء", "short_name": "الخطط", "url": "./#/plans", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "مسارات التعلّم", "short_name": "المسارات", "url": "./#/paths", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

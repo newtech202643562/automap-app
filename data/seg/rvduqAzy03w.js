@@ -1,0 +1,1 @@
+window.AM_SG=window.AM_SG||{};window.AM_SG["rvduqAzy03w"]=[[1,"to go back to the Majesty"],[6,"fantasyy"],[24,"to head I could be anywhere all right"],[28,"game on the head"],[30,"right"]];

@@ -1,0 +1,1 @@
+window.AM_SG=window.AM_SG||{};window.AM_SG["DGLlq7GI9-Q"]=[[1,"The AI Black Box."],[3,"Input becomes output."],[5,"But what happened in between?"],[7,"Nobody knows."],[9,"Well, with n8n, you do."],[13,"Meet n8n Assistant."],[16,"See the workflow it builds."],[18,"Connect it. Control it."],[19,"Just... Smash it."],[23,"Nice."],[25,"Bye bye Black Box."]];

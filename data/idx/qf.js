@@ -1,0 +1,1 @@
+window.AM_IX=window.AM_IX||{};Object.assign(window.AM_IX,{"qf":{"можу":"n1a","життям":"n33","користь":"n3r","інша":"n42","старлінки":"n5g"}});
